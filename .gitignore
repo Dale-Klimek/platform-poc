@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# Build outputs
+bin/
+obj/
+out/
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Logs
+*.log
+
+# User-specific
+*.user
+*.suo
+
+# Rider caches
+.gradle/
