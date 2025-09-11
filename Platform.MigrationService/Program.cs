@@ -15,9 +15,9 @@ builder.Services.AddOpenTelemetry()
     .WithTracing(tracing => tracing.AddSource(MigrationRunner.ActivitySourceName));
 
 builder.Services.AddHostedService<Worker>();
-var legacyConnectionString = builder.Configuration.GetConnectionString("Legacy");
+var legacyConnectionString = builder.Configuration.GetConnectionString(Platform.Internal.Shared.Constants.LegacyConnectionStringName);
 Console.WriteLine(legacyConnectionString);
-var platformConnectionString = builder.Configuration.GetConnectionString("Core");
+var platformConnectionString = builder.Configuration.GetConnectionString(Platform.Internal.Shared.Constants.CoreConnectionStringName);
 Console.WriteLine(platformConnectionString);
 builder.Services.AddKeyedSingleton( Constants.Legacy,(sp, key) =>
 {

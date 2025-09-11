@@ -1,13 +1,9 @@
 using Scalar.AspNetCore;
-using Asp.Versioning;
-using Asp.Versioning.ApiExplorer;
 using Platform.Application;
-using Platform.Domain.Interfaces;
 using Platform.Infrastructure;
+using Platform.Internal.Shared;
 using Platform.Web.Endpoints;
 using Platform.Web.Extensions;
-using Platform.Web.Infrastructure;
-using Platform.Web.Services;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -18,9 +14,11 @@ builder.AddServiceDefaults();
 // builder.Services.AddOpenApi("v2"); // additional document for version "v2"
 // builder.Services.AddEndpointsApiExplorer();
 // builder.Services.AddControllers();
+var coreConnectionString = builder.Configuration.GetConnectionString(Constants.CoreConnectionStringName) ?? throw new InvalidOperationException("Core connection string is not set");
+var legacyConnectionString = builder.Configuration.GetConnectionString(Constants.LegacyConnectionStringName) ?? throw new InvalidOperationException("Legacy connection string is not set");
 builder.Services.AddApplication();
 builder.Services.AddWebServices();
-builder.Services.AddInfrastructure(builder.Configuration.GetConnectionString("Core"),builder.Configuration.GetConnectionString("Legacy"));
+builder.Services.AddInfrastructure(coreConnectionString, legacyConnectionString);
 
 // builder.Services.AddSingleton<IUser, UserService>();
 // builder.Services.AddScoped(sp =>

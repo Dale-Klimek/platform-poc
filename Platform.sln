@@ -14,6 +14,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Platform.Application", "Pla
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Platform.MigrationService", "Platform.MigrationService\Platform.MigrationService.csproj", "{947622A0-AD9E-4089-8A01-15C4AAAAAF04}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Platform.Internal.Shared", "Platform.Internal.Shared\Platform.Internal.Shared.csproj", "{B960B6B4-C728-4A6D-9501-163FAE5613B5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -48,5 +50,9 @@ Global
 		{947622A0-AD9E-4089-8A01-15C4AAAAAF04}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{947622A0-AD9E-4089-8A01-15C4AAAAAF04}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{947622A0-AD9E-4089-8A01-15C4AAAAAF04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B960B6B4-C728-4A6D-9501-163FAE5613B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B960B6B4-C728-4A6D-9501-163FAE5613B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B960B6B4-C728-4A6D-9501-163FAE5613B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B960B6B4-C728-4A6D-9501-163FAE5613B5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

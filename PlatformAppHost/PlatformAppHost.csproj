@@ -17,6 +17,9 @@
     </ItemGroup>
 
     <ItemGroup>
+      <ProjectReference Include="..\Platform.Internal.Shared\Platform.Internal.Shared.csproj" 
+                        IsAspireProjectResource="false"
+                        ReferenceOutputAssembly="true" />
       <ProjectReference Include="..\Platform.MigrationService\Platform.MigrationService.csproj" />
       <ProjectReference Include="..\Platform.Web\Platform.Web.csproj" />
     </ItemGroup>
